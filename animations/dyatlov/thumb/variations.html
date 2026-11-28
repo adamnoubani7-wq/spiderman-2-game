@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+body{margin:0;background:#000} canvas{display:block}</style></head><body>
+<canvas id="v1" width="1920" height="1080"></canvas><canvas id="v2" width="1920" height="1080"></canvas><canvas id="v3" width="1920" height="1080"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script>
+<script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env6.js"></script><script src="../web/env7.js"></script>
+<script>
+const Y = '#ffd23a';
+function big(ctx, s, x, y, size, fill, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); text(ctx, s, 0, 0, size, fill, INK, size * .12); ctx.restore(); }
+function bg(ctx, top, bot) { ctx.setTransform(1, 0, 0, 1, 0, 0); const g = ctx.createLinearGradient(0, 0, 0, 1080); g.addColorStop(0, top); g.addColorStop(1, bot); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080); }
+function glowAt(ctx, x, y, r, col) { const g = ctx.createRadialGradient(x, y, 10, x, y, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080); }
+function gash(ctx, x0, y0, x1, y1, w, fill) { const n = 14, pts = [], back = []; for (let i = 0; i <= n; i++) { const f = i / n, x = lerp(x0, x1, f), y = lerp(y0, y1, f), ww = Math.sin(f * Math.PI) * w + 3, j = (i % 2 ? 1 : -1) * w * .18; pts.push([x + j, y - ww]); back.unshift([x - j, y + ww]); } path(ctx, pts.concat(back)); ctx.fillStyle = fill; ctx.fill(); ctx.lineWidth = 10; ctx.strokeStyle = '#5e4320'; ctx.stroke(); }
+function knife(ctx, x, y, s, rot) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); path(ctx, [[0, -18], [260, -6], [300, 0], [260, 10], [0, 18]]); fillStroke(ctx, '#dfe6ee', 7); line(ctx, 30, -4, 240, -2, 4, 'rgba(255,255,255,.8)'); rrect(ctx, -150, -26, 150, 52, 16); fillStroke(ctx, '#5a3b26', 7); rrect(ctx, -16, -40, 26, 80, 8); fillStroke(ctx, '#9aa3ad', 6); ctx.restore(); }
+
+
+// thumbnail B with one micro-tweak per version (thumbnail-generator method, drawn locally)
+function Bv(id, o) { const ctx = document.getElementById(id).getContext('2d');
+  bg(ctx, o.top, o.bot); stars(ctx, 60, 3, .6); snowfall(ctx, 0, .8, 140, .4);
+  ctx.fillStyle = o.snow; ctx.fillRect(0, 900, 1920, 200); line(ctx, 0, 900, 1920, 900, 6);
+  glowAt(ctx, 1380, 760, o.glowR, o.glow); tent(ctx, 1400, 905, 1.6, { cut: 1, light: 1, bury: .2 });
+  circle(ctx, 1420, 760, 230); ctx.lineWidth = 16; ctx.strokeStyle = o.ring; ctx.stroke();
+  if (o.rim) { ctx.save(); ctx.shadowColor = o.rim; ctx.shadowBlur = 80; }
+  drawStick(ctx, C(HIKERS[0], { x: 540, y: 2300, s: 2200, shadow: false, arms: { L: [2.2, -2.4], R: [2.2, -2.4] }, face: { eyes: 'wide', mouth: 'o', look: [1, -.1] } }));
+  if (o.rim) { ctx.restore(); drawStick(ctx, C(HIKERS[0], { x: 540, y: 2300, s: 2200, shadow: false, arms: { L: [2.2, -2.4], R: [2.2, -2.4] }, face: { eyes: 'wide', mouth: 'o', look: [1, -.1] } })); }
+  ctx.save(); ctx.translate(1420, 300); ctx.rotate(.04); text(ctx, 'WHY?', 0, 0, 260, o.text, o.outline, 30); ctx.restore();
+  if (o.sub) { ctx.save(); ctx.translate(1420, 470); ctx.rotate(.04); rrect(ctx, -330, -50, 660, 100, 20); fillStroke(ctx, '#d8312b', 8); text(ctx, o.sub, 0, 6, 64, '#fff', INK, 0); ctx.restore(); }
+  vignetteDark(ctx, o.vig); }
+document.fonts.load('700 100px Poppins').then(() => {
+  Bv('v1', { top: '#06101f', bot: '#123a5e', snow: '#b9d2ea', glow: 'rgba(255,200,110,.5)', glowR: 520, ring: '#ff3b30', text: '#ffd23a', outline: INK, vig: .5 });
+  Bv('v2', { top: '#0b1220', bot: '#2a2440', snow: NIGHT_SNOW, glow: 'rgba(255,150,60,.65)', glowR: 640, ring: '#ffd23a', text: '#ffffff', outline: INK, vig: .45, sub: 'CUT FROM INSIDE' });
+  Bv('v3', { top: '#000000', bot: '#14121a', snow: '#8d97a8', glow: 'rgba(255,90,60,.45)', glowR: 560, ring: '#ff3b30', text: '#ff3b30', outline: '#fff', vig: .6, rim: 'rgba(255,60,40,.9)' });
+  document.title = 'ready'; });
+</script></body></html>
