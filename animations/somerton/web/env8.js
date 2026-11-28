@@ -3,7 +3,7 @@ const SAND = '#e6cf9e', SEA = '#3f7fa8', SEA_N = '#1f3d5c', STONE = '#9a958a';
 const slick = col => (ctx, hx, hy, hr) => { ctx.save(); ctx.beginPath(); ctx.rect(hx - hr * 1.3, hy - hr * 1.3, hr * 2.6, hr * .72); ctx.clip(); circle(ctx, hx, hy, hr * 1.04); fillStroke(ctx, col, .012); ctx.restore(); line(ctx, hx - hr * .2, hy - hr * .95, hx + hr * .5, hy - hr * .72, .01, 'rgba(255,255,255,.35)'); };
 const SMAN = { cols: ['#6b6258', '#6b6258'], hat: 'none', belt: false, over: slick('#3a2a20'), torsoOver: shirtTie('#5a2a2a', false) };
 const NURSE = { cols: ['#f4f5f7', '#f4f5f7'], hat: 'none', belt: false, over: (ctx, hx, hy, hr) => { hairBob('#4a3020')(ctx, hx, hy, hr); rrect(ctx, hx - hr * .6, hy - hr * 1.35, hr * 1.2, hr * .42, .02); fillStroke(ctx, '#fff', .01); ctx.fillStyle = '#d8312b'; ctx.fillRect(hx - .012, hy - hr * 1.3, .024, hr * .32); ctx.fillRect(hx - hr * .16, hy - hr * 1.16, hr * .32, .024); } };
-const PROF = { cols: ['#3f5a7a', '#3f5a7a'], hat: 'none', belt: false, over: (ctx, hx, hy, hr) => { slick('#8a8a8a')(ctx, hx, hy, hr); glasses(ctx, hx, hy); }, torsoOver: shirtTie('#c0392b', false) };
+const PROF = { cols: ['#3f5a7a', '#3f5a7a'], hat: 'none', belt: false, over: (ctx, hx, hy, hr) => { slick('#8a8a8a')(ctx, hx, hy, hr); for (const k of [-1, 1]) { circle(ctx, hx + k * .072, hy - .005, .06); ctx.fillStyle = 'rgba(200,230,255,.25)'; ctx.fill(); ctx.lineWidth = .012; ctx.strokeStyle = INK; ctx.stroke(); } line(ctx, hx - .012, hy - .005, hx + .012, hy - .005, .01); }, torsoOver: shirtTie('#c0392b', false) };
 const GENE = { cols: ['#8e44ad', '#8e44ad'], hat: 'none', belt: false, over: hairBob('#c9a46a') };
 const BOXALL = { cols: ['#556b2f', '#556b2f'], hat: 'none', belt: false, over: slick('#2a2a2a') };
 // backgrounds

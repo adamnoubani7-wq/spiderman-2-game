@@ -101,7 +101,7 @@ for t, tr, sec in CUES:
     if t <= 0: continue
     if sec: place(sfx, riser(1.4) * .6, t - 1.3, .14); place(sfx, boom(), t + .05, .45)
     elif tr == 'whip': place(sfx, whoosh(.36), t - .22, .3)
-for t0, t1 in EV['wind']: place(sfx, noise_bed(t1 - t0 + .5, 200, 1400, .25, .6, .35), t0)
+for t0, t1 in EV['wind']: place(sfx, noise_bed(t1 - t0 + .5, 120, 900, .3, .8, .12), t0)   # ocean waves
 for t in EV['stamps']: place(sfx, stamp_sfx(), t, .45)
 for t in EV['hits']: place(sfx, boom(1.0), t, .6); place(sfx, thud(50, .6, 1), t, .45)
 place(sfx, chime(880, 1.4), EV['vo_end'] + .4, .25)
