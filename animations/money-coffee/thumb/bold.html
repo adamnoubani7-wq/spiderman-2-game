@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+body{margin:0;background:#000} canvas{display:block}</style></head><body>
+<canvas id="v1" width="1920" height="1080"></canvas><canvas id="v2" width="1920" height="1080"></canvas><canvas id="v3" width="1920" height="1080"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script>
+<script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env5.js"></script>
+<script>
+const C2 = (b, e) => Object.assign({}, b, e), Y = '#ffd23a';
+function bg(ctx, a, b) { ctx.setTransform(1, 0, 0, 1, 0, 0); const g = ctx.createLinearGradient(0, 0, 1920, 1080); g.addColorStop(0, a); g.addColorStop(1, b); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080); }
+function glow(ctx, x, y, r, c) { const g = ctx.createRadialGradient(x, y, 10, x, y, r); g.addColorStop(0, c); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080); }
+function big(ctx, s, x, y, size, fill, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); text(ctx, s, 0, 0, size, fill, INK, size * .12); ctx.restore(); }
+function block(ctx, s, x, y, size, bgc, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.font = `700 ${size}px Poppins`; const w = ctx.measureText(s).width + size * .7, h = size * 1.25; rrect(ctx, -w / 2, -h / 2, w, h, 26); fillStroke(ctx, bgc, 12); text(ctx, s, 0, size * .06, size, '#fff', INK, 0); ctx.restore(); }
+function vig(ctx, a) { ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); const g = ctx.createRadialGradient(960, 540, 300, 960, 540, 1150); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${a})`); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080); ctx.restore(); }
+function cup(ctx, x, y, s, rot = 0, coins = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
+  path(ctx, [[-50, -110], [50, -110], [38, 40], [-38, 40]]); fillStroke(ctx, '#fff', 6); path(ctx, [[-46, -60], [46, -60], [42, -10], [-42, -10]]); fillStroke(ctx, '#b07a4a', 5); rrect(ctx, -58, -134, 116, 28, 10); fillStroke(ctx, '#3a2a22', 6);
+  if (!coins) for (let k = 0; k < 3; k++) { ctx.beginPath(); ctx.moveTo(-20 + k * 20, -150); ctx.quadraticCurveTo(0 + k * 20, -185, -20 + k * 20, -220); ctx.lineWidth = 7; ctx.strokeStyle = 'rgba(200,200,210,.8)'; ctx.stroke(); } ctx.restore(); }
+function priceTag(ctx, x, y, s, t) { ctx.save(); ctx.translate(x, y); ctx.rotate(-.12); ctx.scale(s, s); path(ctx, [[-110, -55], [80, -55], [130, 0], [80, 55], [-110, 55]]); fillStroke(ctx, '#d8312b', 7); circle(ctx, 80, 0, 10); ctx.fillStyle = '#fff'; ctx.fill(); text(ctx, t, -10, 4, 72, '#fff', INK, 0); ctx.restore(); }
+// V1: giant shocked Sam holding a giant coffee, gold money glow
+function V1() { const ctx = document.getElementById('v1').getContext('2d'); bg(ctx, '#0b1a12', '#1f5a3a'); glow(ctx, 1450, 640, 720, 'rgba(245,197,66,.5)');
+  for (const [x, n] of [[1250, 14], [1400, 22], [1550, 28], [1700, 20], [1850, 12]]) coinStack(ctx, x, 1070, n, 82);
+  drawStick(ctx, C2(SAM, { x: 470, y: 2350, s: 2200, shadow: false, arms: { L: [.3, -.1], R: [.3, -.1] }, face: { eyes: 'wide', mouth: 'o', look: [1, -.1] } }));
+  cup(ctx, 1000, 900, 3.4); priceTag(ctx, 1000, 420, 1.2, '$5');
+  big(ctx, 'WORTH IT?', 1400, 150, 150, Y, -.02); vig(ctx, .4); }
+// V2: the cup pours coins instead of coffee
+function V2() { const ctx = document.getElementById('v2').getContext('2d'); bg(ctx, '#2b1a10', '#6b3f22'); glow(ctx, 1300, 700, 700, 'rgba(245,197,66,.45)');
+  cup(ctx, 1150, 380, 2.6, 2.2, 1); for (let k = 0; k < 26; k++) { const f = k / 26; coin(ctx, 1220 + Math.sin(k * 2.1) * 120 + f * 160, 470 + f * 560, 52 - f * 8, k); }
+  coinStack(ctx, 1500, 1080, 9, 110); coinStack(ctx, 1720, 1080, 6, 110);
+  drawStick(ctx, C2(SAM, { x: 420, y: 2350, s: 2150, shadow: false, arms: { L: [2.2, -2.4], R: [2.2, -2.4] }, face: { eyes: 'wide', mouth: 'o', look: [1, .1] } }));
+  block(ctx, 'STILL BUYING?', 1300, 130, 120, '#d8312b', -.03); vig(ctx, .45); }
+// V3: dark + red, the daily habit as a mistake
+function V3() { const ctx = document.getElementById('v3').getContext('2d'); bg(ctx, '#0a0a0f', '#2a0f0f'); glow(ctx, 1350, 600, 700, 'rgba(216,49,43,.45)');
+  ctx.save(); ctx.lineJoin = 'round'; const pts = [[1160, 520], [1290, 590], [1380, 550], [1520, 730], [1610, 690], [1740, 880]]; for (const [c, w] of [[INK, 70], ['#ff3b30', 46]]) { path(ctx, pts, false); ctx.lineWidth = w; ctx.strokeStyle = c; ctx.stroke(); } ctx.translate(1740, 880); ctx.rotate(Math.atan2(190, 130)); path(ctx, [[90, 0], [-50, -80], [-50, 80]]); fillStroke(ctx, '#ff3b30', 12); ctx.restore();
+  drawStick(ctx, C2(SAM, { x: 470, y: 2350, s: 2200, shadow: false, arms: { L: [.3, -.1], R: [.3, -.1] }, face: { eyes: 'wide', mouth: 'o', look: [1, .2] } }));
+  cup(ctx, 1000, 640, 1.7, .1); big(ctx, 'BIG', 1500, 140, 170, '#fff', -.02); block(ctx, 'MISTAKE?', 1500, 330, 140, '#d8312b', -.04); vig(ctx, .45); }
+document.fonts.load('700 100px Poppins').then(() => { V1(); V2(); V3(); document.title = 'ready'; });
+</script></body></html>
