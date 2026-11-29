@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+body{margin:0;background:#000} canvas{display:block}</style></head><body>
+<canvas id="v1" width="1920" height="1080"></canvas><canvas id="v2" width="1920" height="1080"></canvas><canvas id="v3" width="1920" height="1080"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script>
+<script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env5.js"></script>
+<script>
+const C2 = (b, e) => Object.assign({}, b, e), Y = '#ffd23a';
+function bg(ctx, a, b) { ctx.setTransform(1, 0, 0, 1, 0, 0); const g = ctx.createLinearGradient(0, 0, 1920, 1080); g.addColorStop(0, a); g.addColorStop(1, b); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080); }
+function glow(ctx, x, y, r, c) { const g = ctx.createRadialGradient(x, y, 10, x, y, r); g.addColorStop(0, c); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080); }
+function big(ctx, s, x, y, size, fill, rot = 0, sw) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); text(ctx, s, 0, 0, size, fill, INK, sw ?? size * .12); ctx.restore(); }
+function block(ctx, s, x, y, size, bgc, rot = 0) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.font = `700 ${size}px Poppins`; const w = ctx.measureText(s).width + size * .7, h = size * 1.25; rrect(ctx, -w / 2, -h / 2, w, h, 26); fillStroke(ctx, bgc, 12); text(ctx, s, 0, size * .06, size, '#fff', INK, 0); ctx.restore(); }
+function vig(ctx, a) { ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); const g = ctx.createRadialGradient(960, 540, 300, 960, 540, 1150); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${a})`); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080); ctx.restore(); }
+// V1: giant shocked Alex, Sam's glowing gold tower behind
+function V1() { const ctx = document.getElementById('v1').getContext('2d'); bg(ctx, '#0b1a12', '#1f5a3a'); glow(ctx, 1430, 650, 700, 'rgba(245,197,66,.55)');
+  for (const [x, n] of [[1180, 16], [1330, 24], [1480, 30], [1630, 22], [1780, 14]]) coinStack(ctx, x, 1060, n, 88);
+  for (const [x, y, r] of [[1250, 260, -.3], [1700, 300, .25], [1520, 160, .1]]) bill(ctx, x, y, 190, r);
+  drawStick(ctx, C2(ALEX, { x: 520, y: 2350, s: 2250, shadow: false, arms: { L: [2.2, -2.4], R: [2.2, -2.4] }, face: { eyes: 'wide', mouth: 'o', look: [1, -.1] } }));
+  big(ctx, '$140,000', 1430, 150, 170, Y, -.02); block(ctx, 'GONE', 1430, 340, 150, '#d8312b', -.04); vig(ctx, .45); }
+// V2: two faces, split, the ages huge
+function V2() { const ctx = document.getElementById('v2').getContext('2d'); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = '#1f8a4c'; ctx.fillRect(0, 0, 960, 1080); ctx.fillStyle = '#b8322b'; ctx.fillRect(960, 0, 960, 1080); line(ctx, 960, 0, 960, 1080, 16, INK);
+  glow(ctx, 480, 700, 600, 'rgba(255,255,255,.18)'); glow(ctx, 1440, 700, 600, 'rgba(255,255,255,.12)');
+  drawStick(ctx, C2(SAM, { x: 480, y: 2300, s: 2050, shadow: false, arms: { L: [2.6, .2], R: [2.6, .2] }, face: { eyes: 'happy', mouth: 'grin' } }));
+  drawStick(ctx, C2(ALEX, { x: 1440, y: 2300, s: 2050, shadow: false, arms: { L: [2.2, -2.4], R: [2.2, -2.4] }, face: { eyes: 'wide', mouth: 'o' } }));
+  big(ctx, '25', 230, 170, 220, '#fff', -.05); big(ctx, '35', 1690, 170, 220, '#fff', .05);
+  block(ctx, '$262K', 600, 190, 100, '#0f5a32', -.03); block(ctx, '$122K', 1320, 190, 100, '#7a1f1a', .03);
+  circle(ctx, 960, 540, 120); fillStroke(ctx, Y, 14); text(ctx, 'VS', 960, 550, 110, INK, INK, 0); vig(ctx, .35); }
+// V3: giant face, red crash arrow, 10 YEARS LATE
+function V3() { const ctx = document.getElementById('v3').getContext('2d'); bg(ctx, '#140a0a', '#3a1414'); glow(ctx, 1400, 520, 700, 'rgba(216,49,43,.45)');
+  ctx.save(); ctx.lineJoin = 'round'; ctx.lineCap = 'round'; const pts = [[1020, 480], [1180, 540], [1290, 500], [1450, 680], [1560, 640], [1720, 820]]; for (const [c, w] of [[INK, 70], ['#ff3b30', 46]]) { path(ctx, pts, false); ctx.lineWidth = w; ctx.strokeStyle = c; ctx.stroke(); }
+  ctx.translate(1720, 820); ctx.rotate(Math.atan2(180, 160)); path(ctx, [[90, 0], [-50, -80], [-50, 80]]); fillStroke(ctx, '#ff3b30', 12); ctx.restore();
+  drawStick(ctx, C2(ALEX, { x: 520, y: 2350, s: 2250, shadow: false, arms: { L: [2.2, -2.4], R: [2.2, -2.4] }, face: { eyes: 'wide', mouth: 'o', look: [1, .2] } }));
+  big(ctx, '10 YEARS', 1400, 140, 170, '#fff', -.02); block(ctx, 'LATE', 1400, 330, 150, '#d8312b', -.04); block(ctx, '−$140,000', 1380, 970, 100, '#d8312b', .02); vig(ctx, .45); }
+document.fonts.load('700 100px Poppins').then(() => { V1(); V2(); V3(); document.title = 'ready'; });
+</script></body></html>
