@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+@font-face{font-family:Lora;font-weight:400 700;src:url(../web/fonts/Lora-Variable.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script>
+<script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env6.js"></script><script src="../web/env7.js"></script><script src="../web/env8.js"></script><script src="../web/env9.js"></script>
+<script>
+const D = (ctx, o, x, y, s, extra = {}) => drawStick(ctx, C(o, { x, y, s, ...extra }));
+const V = +location.hash.slice(1);
+function nightSky(ctx, top = '#070b16', bot = '#2a3550', h = 768) { ctx.setTransform(1,0,0,1,0,0); const g = ctx.createLinearGradient(0, 0, 0, h); g.addColorStop(0, top); g.addColorStop(1, bot); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, h); }
+function glow(ctx, x, y, r, c) { ctx.setTransform(1,0,0,1,0,0); const g = ctx.createRadialGradient(x, y, 20, x, y, r); g.addColorStop(0, c); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080); }
+function draw() {
+  const ctx = document.getElementById('c').getContext('2d');
+  if (V === 1) { // one coat left
+    ctx.fillStyle = '#1a1712'; ctx.fillRect(0, 0, 1920, 1080);
+    glow(ctx, 640, 520, 700, 'rgba(255,200,110,.45)');
+    oilskins(ctx, 640, 330, 1.75, [0, 0, 1], 0);
+    vignetteDark(ctx, .55);
+    D(ctx, MOORE, 1500, 2350, 2300, { shadow: false, face: { eyes: 'wide', mouth: 'o', look: [-1, .2] } });
+    ctx.save(); ctx.translate(560, 140); ctx.rotate(-.03); rrect(ctx, -440, -90, 880, 180, 26); fillStroke(ctx, '#d8312b', 12); text(ctx, '2 MISSING', 0, 8, 130, '#fff', INK, 0); ctx.restore();
+    ctx.save(); ctx.translate(560, 960); ctx.rotate(-.03); text(ctx, 'WHY?', 0, 0, 160, '#ffd23a', INK, 20); ctx.restore();
+  }
+  if (V === 2) { // the wave
+    seaScene(ctx, { x: 960, y: 540, z: 1 }, 'storm', 1.2, 800); nightSky(ctx, '#05070e', '#243049', 798);
+    island(ctx, 760, 900, .62, { lit: 1, t: 2.2 }); rain(ctx, 1.3, .35, 140, .5);
+    // giant wave curling over from the right
+    ctx.setTransform(1,0,0,1,0,0); ctx.beginPath(); ctx.moveTo(1920, 1080); ctx.lineTo(820, 1080); ctx.bezierCurveTo(1000, 900, 1050, 520, 1200, 300); ctx.bezierCurveTo(1320, 120, 1560, 40, 1760, 90); ctx.bezierCurveTo(1560, 140, 1420, 260, 1480, 380); ctx.bezierCurveTo(1560, 300, 1700, 300, 1920, 330); ctx.closePath();
+    const g = ctx.createLinearGradient(900, 0, 1920, 1080); g.addColorStop(0, '#3f7fb0'); g.addColorStop(1, '#0e2a48'); ctx.fillStyle = g; ctx.fill(); ctx.lineWidth = 12; ctx.strokeStyle = INK; ctx.stroke();
+    ctx.lineWidth = 10; ctx.strokeStyle = '#e8f4ff'; ctx.beginPath(); ctx.moveTo(1240, 260); ctx.bezierCurveTo(1360, 120, 1560, 60, 1740, 92); ctx.stroke();
+    for (let k = 0; k < 14; k++) { ctx.beginPath(); ctx.arc(1200 + k * 40, 250 - Math.sin(k * .45) * 140 + (k % 3) * 18, 14 + (k % 4) * 5, 0, 6.3); ctx.fillStyle = '#f4fbff'; ctx.fill(); }
+    vignetteDark(ctx, .4);
+    ctx.save(); ctx.translate(470, 170); ctx.rotate(-.03); rrect(ctx, -380, -90, 760, 180, 26); fillStroke(ctx, '#d8312b', 12); text(ctx, 'THE SEA?', 0, 8, 140, '#fff', INK, 0); ctx.restore();
+  }
+  if (V === 3) { // fading keepers
+    nightSky(ctx, '#05070e', '#1c2640', 1080); rain(ctx, 1.3, .3, 140, .5);
+    glow(ctx, 1330, 520, 700, 'rgba(160,190,255,.22)');
+    const P = [[DUCAT, 420, .2], [MARSHALL, 1000, .5], [MACARTHUR, 1580, 1]];
+    P.forEach(([o, x, a]) => D(ctx, o, x, 2050, 1700, { shadow: false, alpha: a, face: { eyes: 'wide', mouth: 'o', look: [0, 0] } }));
+    vignetteDark(ctx, .45);
+    stamp(ctx, 960, 150, 'GONE.', '#e0362c', -.08, 1, 190);
+  }
+  document.title = 'ready';
+}
+document.fonts.load('700 100px Poppins').then(() => document.fonts.load('700 100px Lora')).then(draw);
+</script></body></html>
