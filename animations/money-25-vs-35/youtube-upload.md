@@ -44,7 +44,7 @@ WHAT MAKES A GOOD INDEX FUND
 
 Already 35 or 45? Don't panic. The second best time to start is today.
 
-New here? Stickonomics explains money with stick figures and real numbers. Subscribe for more money questions answered simply.
+New here? Vestorique explains money with stick figures and real numbers. Subscribe for more money questions answered simply.
 
 Disclaimer: This video is for education only and is not financial advice. Markets can go down as well as up. All numbers assume about 7% a year after inflation, with money added every month, and are rounded. Past results don't guarantee future returns.
 
@@ -52,7 +52,7 @@ Disclaimer: This video is for education only and is not financial advice. Market
 ---
 
 ## Tags (paste into the Tags box)
-start investing at 25, investing at 25 vs 35, invest 100 a month, $100 a month investing, compound growth, compound growth explained, investing for beginners, how to start investing, index fund for beginners, rule of 72, dollar cost averaging, personal finance explained, money explained, stick figure explained, Stickonomics
+start investing at 25, investing at 25 vs 35, invest 100 a month, $100 a month investing, compound growth, compound growth explained, investing for beginners, how to start investing, index fund for beginners, rule of 72, dollar cost averaging, personal finance explained, money explained, stick figure explained, Vestorique
 
 ## Settings
 - Category: Education

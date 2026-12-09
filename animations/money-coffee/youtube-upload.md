@@ -22,7 +22,7 @@ Spoiler: you don't have to quit coffee.
 6:06 A simple 3-step plan
 7:04 Recap
 
-Subscribe to Stickonomics for more money questions explained with real numbers.
+Subscribe to Vestorique for more money questions explained with real numbers.
 
 For education only, not financial advice. Numbers assume about 7% a year after inflation, with money added every month.
 
@@ -30,7 +30,7 @@ For education only, not financial advice. Numbers assume about 7% a year after i
 ---
 
 ## Tags
-5 dollar coffee, latte factor, small daily habits, how to save money, invest 150 a month, compound growth, compound growth explained, investing for beginners, how to start investing, index fund for beginners, pay yourself first, money habits, personal finance explained, stick figure explained, Stickonomics
+5 dollar coffee, latte factor, small daily habits, how to save money, invest 150 a month, compound growth, compound growth explained, investing for beginners, how to start investing, index fund for beginners, pay yourself first, money habits, personal finance explained, stick figure explained, Vestorique
 
 ## Settings
 Category: Education · Language: English · Not made for kids · Upload 17:00-19:00 UAE
