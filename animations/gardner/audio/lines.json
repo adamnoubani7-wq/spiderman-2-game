@@ -1,0 +1,902 @@
+[
+ {
+  "i": 0,
+  "text": "In the early hours of March eighteenth, nineteen ninety, two police officers knocked on the side door of a museum in Boston.",
+  "start": 0.0,
+  "dur": 11.238
+ },
+ {
+  "i": 1,
+  "text": "They said they'd heard about a disturbance, and they needed to come in.",
+  "start": 11.478,
+  "dur": 5.357
+ },
+ {
+  "i": 2,
+  "text": "The young guard on duty let them in.",
+  "start": 16.956,
+  "dur": 2.894
+ },
+ {
+  "i": 3,
+  "text": "Eighty one minutes later, they drove away with thirteen works of art.",
+  "start": 19.97,
+  "dur": 5.729
+ },
+ {
+  "i": 4,
+  "text": "Paintings by Rembrandt. By Vermeer. By Degas and Manet.",
+  "start": 25.819,
+  "dur": 5.09
+ },
+ {
+  "i": 5,
+  "text": "Together, worth around half a billion dollars.",
+  "start": 31.029,
+  "dur": 3.719
+ },
+ {
+  "i": 6,
+  "text": "The police officers weren't police officers.",
+  "start": 34.868,
+  "dur": 3.594
+ },
+ {
+  "i": 7,
+  "text": "And more than thirty years later, not a single piece has been found.",
+  "start": 38.581,
+  "dur": 5.684
+ },
+ {
+  "i": 8,
+  "text": "Today, the empty frames are still hanging on the museum walls, waiting.",
+  "start": 44.385,
+  "dur": 5.907
+ },
+ {
+  "i": 9,
+  "text": "It's often called the biggest art theft in history, and it has never been solved.",
+  "start": 50.412,
+  "dur": 6.637
+ },
+ {
+  "i": 10,
+  "text": "Let's go through what happened, minute by minute, the clues, the suspects, and where the paintings might be now.",
+  "start": 57.169,
+  "dur": 8.992
+ },
+ {
+  "i": 11,
+  "text": "This is the Gardner Museum heist.",
+  "start": 66.281,
+  "dur": 3.017
+ },
+ {
+  "i": 12,
+  "text": "Part one. The museum.",
+  "start": 69.418,
+  "dur": 1.959
+ },
+ {
+  "i": 13,
+  "text": "The museum belonged to a woman named Isabella Stewart Gardner.",
+  "start": 71.497,
+  "dur": 5.776
+ },
+ {
+  "i": 14,
+  "text": "She was a rich, bold art collector who lived in Boston more than a hundred years ago.",
+  "start": 77.393,
+  "dur": 7.417
+ },
+ {
+  "i": 15,
+  "text": "She spent decades buying paintings, statues, and furniture from all over the world.",
+  "start": 84.931,
+  "dur": 7.332
+ },
+ {
+  "i": 16,
+  "text": "Then she built a museum to hold them, designed to look like a palace in Venice.",
+  "start": 92.383,
+  "dur": 6.579
+ },
+ {
+  "i": 17,
+  "text": "It opened in nineteen oh three.",
+  "start": 99.082,
+  "dur": 2.823
+ },
+ {
+  "i": 18,
+  "text": "And she arranged every single object herself. Every painting, every chair, every vase.",
+  "start": 102.025,
+  "dur": 8.393
+ },
+ {
+  "i": 19,
+  "text": "When she died, her will had one strict rule.",
+  "start": 110.539,
+  "dur": 3.516
+ },
+ {
+  "i": 20,
+  "text": "Nothing could be moved, and nothing could be added.",
+  "start": 114.175,
+  "dur": 4.095
+ },
+ {
+  "i": 21,
+  "text": "The museum had to stay exactly the way she left it.",
+  "start": 118.39,
+  "dur": 4.245
+ },
+ {
+  "i": 22,
+  "text": "Remember that rule. It explains something strange you can still see there today.",
+  "start": 122.755,
+  "dur": 6.726
+ },
+ {
+  "i": 23,
+  "text": "Part two. The night.",
+  "start": 129.601,
+  "dur": 1.788
+ },
+ {
+  "i": 24,
+  "text": "It was the night after Saint Patrick's Day.",
+  "start": 131.509,
+  "dur": 3.373
+ },
+ {
+  "i": 25,
+  "text": "Boston had been celebrating all evening, and the streets were full of people in costumes.",
+  "start": 135.003,
+  "dur": 7.707
+ },
+ {
+  "i": 26,
+  "text": "Inside the museum, two guards were working the night shift.",
+  "start": 142.83,
+  "dur": 4.902
+ },
+ {
+  "i": 27,
+  "text": "One of them was Richard Abath. He was twenty three years old, a musician who worked as a guard to pay the bills.",
+  "start": 147.852,
+  "dur": 9.552
+ },
+ {
+  "i": 28,
+  "text": "At around one twenty in the morning, Abath was sitting at the security desk.",
+  "start": 157.523,
+  "dur": 6.13
+ },
+ {
+  "i": 29,
+  "text": "The buzzer rang at the side door.",
+  "start": 163.773,
+  "dur": 2.8
+ },
+ {
+  "i": 30,
+  "text": "On the camera, he saw two men in police uniforms, with police hats and moustaches.",
+  "start": 166.693,
+  "dur": 7.715
+ },
+ {
+  "i": 31,
+  "text": "They said they were responding to a disturbance, and asked to be let in.",
+  "start": 174.528,
+  "dur": 5.614
+ },
+ {
+  "i": 32,
+  "text": "The rule was clear. Never let anyone in at night, for any reason.",
+  "start": 180.262,
+  "dur": 5.601
+ },
+ {
+  "i": 33,
+  "text": "But these were police officers. Or so it seemed.",
+  "start": 185.983,
+  "dur": 4.268
+ },
+ {
+  "i": 34,
+  "text": "Abath pressed the button, and the door opened.",
+  "start": 190.37,
+  "dur": 3.443
+ },
+ {
+  "i": 35,
+  "text": "Part three. This is a robbery.",
+  "start": 193.934,
+  "dur": 2.722
+ },
+ {
+  "i": 36,
+  "text": "One of the officers looked at Abath and said he looked familiar.",
+  "start": 196.776,
+  "dur": 5.154
+ },
+ {
+  "i": 37,
+  "text": "He said there might be a warrant out for his arrest, and asked him to come out from behind the desk.",
+  "start": 202.049,
+  "dur": 7.781
+ },
+ {
+  "i": 38,
+  "text": "Abath stepped away from the desk.",
+  "start": 209.951,
+  "dur": 2.521
+ },
+ {
+  "i": 39,
+  "text": "That desk had the only alarm button in the whole building.",
+  "start": 212.592,
+  "dur": 4.251
+ },
+ {
+  "i": 40,
+  "text": "The officers pushed him against the wall and put handcuffs on him.",
+  "start": 216.963,
+  "dur": 5.289
+ },
+ {
+  "i": 41,
+  "text": "Then the second guard walked in from his rounds, and he was handcuffed too.",
+  "start": 222.372,
+  "dur": 5.807
+ },
+ {
+  "i": 42,
+  "text": "Only then did one of the men say it.",
+  "start": 228.299,
+  "dur": 3.026
+ },
+ {
+  "i": 43,
+  "text": "Gentlemen, this is a robbery.",
+  "start": 231.445,
+  "dur": 2.731
+ },
+ {
+  "i": 44,
+  "text": "The thieves took both guards down to the basement.",
+  "start": 234.296,
+  "dur": 3.866
+ },
+ {
+  "i": 45,
+  "text": "They wrapped tape around their heads and hands, and handcuffed them to pipes, far apart from each other.",
+  "start": 238.282,
+  "dur": 8.503
+ },
+ {
+  "i": 46,
+  "text": "The guards weren't hurt. But for the rest of the night, nobody was watching the museum.",
+  "start": 246.905,
+  "dur": 7.028
+ },
+ {
+  "i": 47,
+  "text": "Part four. Eighty one minutes.",
+  "start": 254.053,
+  "dur": 2.493
+ },
+ {
+  "i": 48,
+  "text": "The thieves went upstairs, to a room called the Dutch Room.",
+  "start": 256.666,
+  "dur": 4.814
+ },
+ {
+  "i": 49,
+  "text": "Motion sensors in each room recorded their footsteps, one room at a time.",
+  "start": 261.6,
+  "dur": 6.523
+ },
+ {
+  "i": 50,
+  "text": "The first painting they went for was a Rembrandt.",
+  "start": 268.244,
+  "dur": 3.951
+ },
+ {
+  "i": 51,
+  "text": "The Storm on the Sea of Galilee. It's the only seascape Rembrandt ever painted.",
+  "start": 272.315,
+  "dur": 7.01
+ },
+ {
+  "i": 52,
+  "text": "They didn't carefully lift it down.",
+  "start": 279.445,
+  "dur": 2.608
+ },
+ {
+  "i": 53,
+  "text": "They cut it out of its frame with a blade.",
+  "start": 282.174,
+  "dur": 2.852
+ },
+ {
+  "i": 54,
+  "text": "Then another Rembrandt. A lady and a gentleman, dressed in black.",
+  "start": 285.145,
+  "dur": 5.702
+ },
+ {
+  "i": 55,
+  "text": "Then a small painting called The Concert, by Vermeer.",
+  "start": 290.967,
+  "dur": 4.374
+ },
+ {
+  "i": 56,
+  "text": "Only about thirty four paintings by Vermeer are known to exist in the whole world.",
+  "start": 295.461,
+  "dur": 7.413
+ },
+ {
+  "i": 57,
+  "text": "This one alone could be worth over two hundred million dollars.",
+  "start": 302.993,
+  "dur": 5.095
+ },
+ {
+  "i": 58,
+  "text": "They took a landscape by another Dutch painter.",
+  "start": 308.208,
+  "dur": 3.774
+ },
+ {
+  "i": 59,
+  "text": "A tiny Rembrandt self portrait, about the size of a postage stamp.",
+  "start": 312.102,
+  "dur": 6.24
+ },
+ {
+  "i": 60,
+  "text": "And an ancient Chinese bronze cup, more than three thousand years old.",
+  "start": 318.463,
+  "dur": 6.184
+ },
+ {
+  "i": 61,
+  "text": "Then they moved to another gallery, and took five sketches by Degas.",
+  "start": 324.767,
+  "dur": 5.766
+ },
+ {
+  "i": 62,
+  "text": "And then, they did something odd.",
+  "start": 330.653,
+  "dur": 2.514
+ },
+ {
+  "i": 63,
+  "text": "They tried to unscrew a flag from Napoleon's army from the wall.",
+  "start": 333.287,
+  "dur": 5.209
+ },
+ {
+  "i": 64,
+  "text": "When it wouldn't come off, they took the small golden eagle from the top of its pole instead.",
+  "start": 338.616,
+  "dur": 7.222
+ },
+ {
+  "i": 65,
+  "text": "Part five. The strange choices.",
+  "start": 345.958,
+  "dur": 2.913
+ },
+ {
+  "i": 66,
+  "text": "Experts have been confused by this robbery for decades.",
+  "start": 348.991,
+  "dur": 4.714
+ },
+ {
+  "i": 67,
+  "text": "The thieves walked past some of the most valuable paintings in the museum.",
+  "start": 353.826,
+  "dur": 5.899
+ },
+ {
+  "i": 68,
+  "text": "Upstairs hung a famous painting by Titian, one of the most valuable in the building. They never touched it.",
+  "start": 359.845,
+  "dur": 9.094
+ },
+ {
+  "i": 69,
+  "text": "They took a Rembrandt self portrait painting off the wall, and then left it behind, leaning against a cabinet.",
+  "start": 369.059,
+  "dur": 9.451
+ },
+ {
+  "i": 70,
+  "text": "But they took the cheap metal eagle.",
+  "start": 378.629,
+  "dur": 2.793
+ },
+ {
+  "i": 71,
+  "text": "And then there's the Manet.",
+  "start": 381.543,
+  "dur": 1.98
+ },
+ {
+  "i": 72,
+  "text": "A painting called Chez Tortoni was taken from a room downstairs, called the Blue Room.",
+  "start": 383.643,
+  "dur": 7.501
+ },
+ {
+  "i": 73,
+  "text": "But the motion sensors didn't record the thieves going into the Blue Room at all.",
+  "start": 391.264,
+  "dur": 6.425
+ },
+ {
+  "i": 74,
+  "text": "The only footsteps recorded in that room that night belonged to the guard at the desk, Richard Abath, earlier in the night.",
+  "start": 397.808,
+  "dur": 10.495
+ },
+ {
+  "i": 75,
+  "text": "And the empty frame of the Manet was found on a chair, in the security director's office.",
+  "start": 408.423,
+  "dur": 7.38
+ },
+ {
+  "i": 76,
+  "text": "Part six. The getaway.",
+  "start": 415.923,
+  "dur": 2.274
+ },
+ {
+  "i": 77,
+  "text": "Before they left, the thieves went to the security office.",
+  "start": 418.317,
+  "dur": 4.641
+ },
+ {
+  "i": 78,
+  "text": "They took the tape from the security camera recorder.",
+  "start": 423.079,
+  "dur": 4.14
+ },
+ {
+  "i": 79,
+  "text": "They wanted to leave no faces behind.",
+  "start": 427.339,
+  "dur": 3.368
+ },
+ {
+  "i": 80,
+  "text": "At about two forty five in the morning, they carried the art out of the side door in two trips.",
+  "start": 430.827,
+  "dur": 7.744
+ },
+ {
+  "i": 81,
+  "text": "A car drove away, and the museum went quiet.",
+  "start": 438.691,
+  "dur": 4.45
+ },
+ {
+  "i": 82,
+  "text": "In the basement, the guards were still tied up.",
+  "start": 443.261,
+  "dur": 3.596
+ },
+ {
+  "i": 83,
+  "text": "Nobody knew what had happened until the morning shift arrived, and couldn't get in.",
+  "start": 446.977,
+  "dur": 6.206
+ },
+ {
+  "i": 84,
+  "text": "The police came, found the guards, and then saw the walls.",
+  "start": 453.304,
+  "dur": 4.628
+ },
+ {
+  "i": 85,
+  "text": "Empty frames, and broken glass, all over the floor.",
+  "start": 458.052,
+  "dur": 4.519
+ },
+ {
+  "i": 86,
+  "text": "Part seven. The investigation.",
+  "start": 462.691,
+  "dur": 2.93
+ },
+ {
+  "i": 87,
+  "text": "The FBI took over the case.",
+  "start": 465.74,
+  "dur": 2.715
+ },
+ {
+  "i": 88,
+  "text": "The museum was in shock. And there was another problem.",
+  "start": 468.575,
+  "dur": 4.678
+ },
+ {
+  "i": 89,
+  "text": "The museum didn't have insurance against theft.",
+  "start": 473.373,
+  "dur": 3.59
+ },
+ {
+  "i": 90,
+  "text": "It was simply too expensive for a collection worth so much.",
+  "start": 477.083,
+  "dur": 4.551
+ },
+ {
+  "i": 91,
+  "text": "So the art couldn't be replaced. It could only be found.",
+  "start": 481.754,
+  "dur": 4.755
+ },
+ {
+  "i": 92,
+  "text": "The museum offered a reward of one million dollars, and later five million.",
+  "start": 486.628,
+  "dur": 6.5
+ },
+ {
+  "i": 93,
+  "text": "Investigators followed thousands of leads, in America and all over Europe.",
+  "start": 493.248,
+  "dur": 7.465
+ },
+ {
+  "i": 94,
+  "text": "People claimed to know where the paintings were. Some asked for money. None of them had the art.",
+  "start": 500.834,
+  "dur": 7.756
+ },
+ {
+  "i": 95,
+  "text": "Part eight. The guard.",
+  "start": 508.71,
+  "dur": 1.944
+ },
+ {
+  "i": 96,
+  "text": "Investigators looked closely at Richard Abath.",
+  "start": 510.773,
+  "dur": 4.185
+ },
+ {
+  "i": 97,
+  "text": "He had let the thieves in, breaking the most basic rule.",
+  "start": 515.078,
+  "dur": 4.526
+ },
+ {
+  "i": 98,
+  "text": "Earlier that night, during his rounds, he had opened the side door for a moment, and then closed it again.",
+  "start": 519.724,
+  "dur": 8.855
+ },
+ {
+  "i": 99,
+  "text": "Some wondered if that was a signal.",
+  "start": 528.699,
+  "dur": 2.658
+ },
+ {
+  "i": 100,
+  "text": "And the only footsteps in the Blue Room, where the Manet was taken, were his.",
+  "start": 531.476,
+  "dur": 6.486
+ },
+ {
+  "i": 101,
+  "text": "Abath always said he had nothing to do with it.",
+  "start": 538.082,
+  "dur": 4.235
+ },
+ {
+  "i": 102,
+  "text": "He said he was just a young guy who made a terrible mistake.",
+  "start": 542.437,
+  "dur": 5.008
+ },
+ {
+  "i": 103,
+  "text": "He was never charged with anything.",
+  "start": 547.564,
+  "dur": 2.833
+ },
+ {
+  "i": 104,
+  "text": "And investigators never found anything that proved he was involved.",
+  "start": 550.517,
+  "dur": 6.237
+ },
+ {
+  "i": 105,
+  "text": "Part nine. The suspects.",
+  "start": 556.874,
+  "dur": 2.334
+ },
+ {
+  "i": 106,
+  "text": "Over the years, the FBI looked at many criminals in Boston and beyond.",
+  "start": 559.328,
+  "dur": 6.748
+ },
+ {
+  "i": 107,
+  "text": "Some were gangsters who were already known for stealing art.",
+  "start": 566.196,
+  "dur": 4.66
+ },
+ {
+  "i": 108,
+  "text": "In twenty thirteen, the FBI made a surprising announcement.",
+  "start": 570.977,
+  "dur": 5.684
+ },
+ {
+  "i": 109,
+  "text": "They said they believed they knew who the thieves were.",
+  "start": 576.781,
+  "dur": 3.699
+ },
+ {
+  "i": 110,
+  "text": "Members of a criminal group, based in New England and the Mid Atlantic.",
+  "start": 580.6,
+  "dur": 5.837
+ },
+ {
+  "i": 111,
+  "text": "They said the paintings were taken to Connecticut and Philadelphia, and offered for sale there, years after the robbery.",
+  "start": 586.557,
+  "dur": 9.976
+ },
+ {
+  "i": 112,
+  "text": "But after that, the trail went cold.",
+  "start": 596.653,
+  "dur": 2.854
+ },
+ {
+  "i": 113,
+  "text": "Later, the FBI said they believed both thieves had already died.",
+  "start": 599.627,
+  "dur": 5.779
+ },
+ {
+  "i": 114,
+  "text": "One older gangster from Connecticut, Robert Gentile, was investigated for years.",
+  "start": 605.526,
+  "dur": 8.085
+ },
+ {
+  "i": 115,
+  "text": "In his house, agents found a list of the stolen paintings, with their prices written next to them.",
+  "start": 613.731,
+  "dur": 8.389
+ },
+ {
+  "i": 116,
+  "text": "He said he knew nothing about where they were.",
+  "start": 622.24,
+  "dur": 3.451
+ },
+ {
+  "i": 117,
+  "text": "He died in twenty twenty one, without ever leading anyone to the art.",
+  "start": 625.811,
+  "dur": 6.116
+ },
+ {
+  "i": 118,
+  "text": "Part ten. The reward.",
+  "start": 632.047,
+  "dur": 2.018
+ },
+ {
+  "i": 119,
+  "text": "In twenty seventeen, the museum doubled its reward.",
+  "start": 634.185,
+  "dur": 4.935
+ },
+ {
+  "i": 120,
+  "text": "Ten million dollars, for information that leads to the art being returned in good condition.",
+  "start": 639.24,
+  "dur": 7.925
+ },
+ {
+  "i": 121,
+  "text": "It's one of the biggest rewards ever offered by a private organization.",
+  "start": 647.285,
+  "dur": 6.206
+ },
+ {
+  "i": 122,
+  "text": "And still, nobody has come forward with the paintings.",
+  "start": 653.611,
+  "dur": 4.431
+ },
+ {
+  "i": 123,
+  "text": "Part eleven. Where are they now?",
+  "start": 658.162,
+  "dur": 2.793
+ },
+ {
+  "i": 124,
+  "text": "Nobody knows if the paintings are even still in one piece.",
+  "start": 661.195,
+  "dur": 5.081
+ },
+ {
+  "i": 125,
+  "text": "Famous paintings like these are almost impossible to sell.",
+  "start": 666.396,
+  "dur": 5.418
+ },
+ {
+  "i": 126,
+  "text": "Every museum and every serious buyer in the world knows they're stolen.",
+  "start": 671.933,
+  "dur": 6.075
+ },
+ {
+  "i": 127,
+  "text": "So some experts think they were stolen to be used as a bargaining chip.",
+  "start": 678.129,
+  "dur": 5.483
+ },
+ {
+  "i": 128,
+  "text": "Something a criminal could trade, to get a shorter prison sentence.",
+  "start": 683.731,
+  "dur": 5.368
+ },
+ {
+  "i": 129,
+  "text": "Others think they're hidden somewhere, in an attic, a basement, or a storage unit, by someone who's scared to come forward.",
+  "start": 689.219,
+  "dur": 10.419
+ },
+ {
+  "i": 130,
+  "text": "And some fear the worst. That they were damaged, or destroyed, long ago.",
+  "start": 699.758,
+  "dur": 5.978
+ },
+ {
+  "i": 131,
+  "text": "Paintings that old are fragile. They were cut out of their frames, and some may have been rolled up.",
+  "start": 705.856,
+  "dur": 7.849
+ },
+ {
+  "i": 132,
+  "text": "The longer they stay hidden, the more they could be harmed.",
+  "start": 713.825,
+  "dur": 4.495
+ },
+ {
+  "i": 133,
+  "text": "Part twelve. The empty frames.",
+  "start": 718.44,
+  "dur": 2.621
+ },
+ {
+  "i": 134,
+  "text": "Remember Isabella's rule? Nothing could be moved, and nothing could be added.",
+  "start": 721.182,
+  "dur": 6.608
+ },
+ {
+  "i": 135,
+  "text": "So the museum never filled the empty spaces with other paintings.",
+  "start": 727.909,
+  "dur": 5.594
+ },
+ {
+  "i": 136,
+  "text": "Today, if you walk into the Dutch Room, you'll see the empty frames, still hanging on the walls.",
+  "start": 733.623,
+  "dur": 7.954
+ },
+ {
+  "i": 137,
+  "text": "Right where the paintings used to be.",
+  "start": 741.697,
+  "dur": 2.718
+ },
+ {
+  "i": 138,
+  "text": "They're a reminder of what was taken.",
+  "start": 744.535,
+  "dur": 2.933
+ },
+ {
+  "i": 139,
+  "text": "And a promise that if the art ever comes back, it has a place waiting for it.",
+  "start": 747.588,
+  "dur": 6.699
+ },
+ {
+  "i": 140,
+  "text": "Part thirteen. Why it still matters.",
+  "start": 754.407,
+  "dur": 3.239
+ },
+ {
+  "i": 141,
+  "text": "These weren't just expensive objects.",
+  "start": 757.766,
+  "dur": 3.086
+ },
+ {
+  "i": 142,
+  "text": "The Storm on the Sea of Galilee is the only seascape Rembrandt ever made.",
+  "start": 760.972,
+  "dur": 6.552
+ },
+ {
+  "i": 143,
+  "text": "There are only around thirty four Vermeers in the world, and one of them is missing.",
+  "start": 767.644,
+  "dur": 6.602
+ },
+ {
+  "i": 144,
+  "text": "They belonged to everyone who walked into that museum, and to everyone who will in the future.",
+  "start": 774.366,
+  "dur": 7.558
+ },
+ {
+  "i": 145,
+  "text": "Somewhere out there, someone may know exactly where they are.",
+  "start": 782.044,
+  "dur": 4.701
+ },
+ {
+  "i": 146,
+  "text": "So, what do you think happened to the Gardner paintings?",
+  "start": 786.865,
+  "dur": 3.843
+ },
+ {
+  "i": 147,
+  "text": "Are they hidden, sold, or lost forever?",
+  "start": 790.948,
+  "dur": 3.321
+ },
+ {
+  "i": 148,
+  "text": "Tell me in the comments.",
+  "start": 794.509,
+  "dur": 1.779
+ },
+ {
+  "i": 149,
+  "text": "And if you like mysteries like this one, subscribe, because there are plenty more cases that have never been solved.",
+  "start": 796.408,
+  "dur": 9.586
+ }
+]
