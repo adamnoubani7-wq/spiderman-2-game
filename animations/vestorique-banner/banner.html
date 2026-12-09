@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../money-rich-broke/web/fonts/Poppins-Bold.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="2560" height="1440"></canvas>
+<script src="../money-rich-broke/web/lib.js"></script><script src="../money-rich-broke/web/chars.js"></script><script src="../money-rich-broke/web/env.js"></script>
+<script src="../money-rich-broke/web/env2.js"></script><script src="../money-rich-broke/web/env3.js"></script><script src="../money-rich-broke/web/env5.js"></script>
+<script>
+const C2 = (b, e) => Object.assign({}, b, e);
+function draw() {
+  const ctx = document.getElementById('c').getContext('2d');
+  // background: dark green, soft grid
+  ctx.fillStyle = '#0f3b2c'; ctx.fillRect(0, 0, 2560, 1440);
+  const g0 = ctx.createRadialGradient(1280, 720, 100, 1280, 720, 1400); g0.addColorStop(0, '#1d6b4c'); g0.addColorStop(1, '#0b2a20'); ctx.fillStyle = g0; ctx.fillRect(0, 0, 2560, 1440);
+  ctx.strokeStyle = 'rgba(255,255,255,.06)'; ctx.lineWidth = 2; for (let x = 0; x <= 2560; x += 80) { ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, 1440); ctx.stroke(); } for (let y = 0; y <= 1440; y += 80) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(2560, y); ctx.stroke(); }
+  // growth curve across the whole width (compounding shape)
+  const pts = []; for (let i = 0; i <= 80; i++) { const u = i / 80; pts.push([u * 2560, 1250 - 820 * (Math.pow(1.07, u * 40) - 1) / (Math.pow(1.07, 40) - 1)]); }
+  ctx.save(); ctx.beginPath(); ctx.moveTo(0, 1440); pts.forEach(p => ctx.lineTo(...p)); ctx.lineTo(2560, 1440); ctx.closePath(); ctx.fillStyle = 'rgba(63,191,116,.18)'; ctx.fill(); ctx.restore();
+  ctx.save(); ctx.lineJoin = 'round'; ctx.beginPath(); pts.forEach((p, i) => i ? ctx.lineTo(...p) : ctx.moveTo(...p)); ctx.lineWidth = 26; ctx.strokeStyle = '#1b1b1f'; ctx.stroke(); ctx.lineWidth = 14; ctx.strokeStyle = '#5be08f'; ctx.stroke(); ctx.restore();
+  // side scenes (visible on desktop/TV, outside the phone-safe middle)
+  floorLine(ctx, 930);
+  for (const [x, n] of [[110, 8], [210, 12], [2240, 16], [2345, 22], [2450, 28]]) coinStack(ctx, x, 925, n, 80);
+  for (const [x, y, r] of [[300, 690, -.25]]) bill(ctx, x, y, 150, r);
+  drawStick(ctx, C2(SAM, { x: 430, y: 930, s: 340, shadow: false, arms: { L: [2.6, .2], R: [2.6, .2] }, face: { eyes: 'happy', mouth: 'grin' } }));
+  drawStick(ctx, C2(ALEX, { x: 2120, y: 930, s: 340, shadow: false, arms: { L: [2.6, .2], R: [2.6, .2] }, face: { eyes: 'happy', mouth: 'grin', look: [-1, 0] } }));
+  // centre: name + tagline (inside 1546x423 safe area: x 507-2053, y 508-931)
+  ctx.save(); ctx.font = '700 190px Poppins'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  ctx.lineWidth = 28; ctx.strokeStyle = '#1b1b1f'; ctx.strokeText('VESTORIQUE', 1280, 660); ctx.fillStyle = '#ffffff'; ctx.fillText('VESTORIQUE', 1280, 660); ctx.restore();
+  ctx.save(); ctx.translate(1280, 800); rrect(ctx, -520, -50, 1040, 100, 50); fillStroke(ctx, '#f4c430', 8); text(ctx, 'Money, explained with stick figures', 0, 4, 52, '#1b1b1f', '#1b1b1f', 0); ctx.restore();
+  text(ctx, 'NEW VIDEO EVERY DAY', 1280, 895, 40, '#ffffff', '#1b1b1f', 8);
+  document.title = 'ready'; }
+document.fonts.load('700 100px Poppins').then(draw);
+</script></body></html>

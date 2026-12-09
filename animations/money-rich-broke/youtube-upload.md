@@ -23,7 +23,7 @@ Sam and Alex have the same job, the same salary and the same bills. Each has $1,
 
 Are you more like Sam or more like Alex right now? Tell me in the comments.
 
-Subscribe to Stickonomics for more money questions explained with real numbers.
+Subscribe to Vestorique for more money questions explained with real numbers.
 
 For education only, not financial advice. Markets can go down as well as up. Numbers assume about 7% a year after inflation, with money added every month.
 
@@ -31,7 +31,7 @@ For education only, not financial advice. Markets can go down as well as up. Num
 ---
 
 ## Tags
-rich vs broke, rich vs poor habits, money habits, pay yourself first, how to budget 1000 dollars, emergency fund, index fund for beginners, lifestyle creep, how to save money, how to start investing, compound growth explained, personal finance explained, stick figure explained, Stickonomics
+rich vs broke, rich vs poor habits, money habits, pay yourself first, how to budget 1000 dollars, emergency fund, index fund for beginners, lifestyle creep, how to save money, how to start investing, compound growth explained, personal finance explained, stick figure explained, Vestorique
 
 ## Settings
 Category: Education · Language: English · Not made for kids · Upload at 9 PM UAE
