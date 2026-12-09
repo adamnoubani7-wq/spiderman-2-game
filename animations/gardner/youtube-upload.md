@@ -3,7 +3,7 @@
 **Title**
 Fake Cops Stole $500 Million of Art in 81 Minutes
 
-**Thumbnail text:** NEVER FOUND (file: thumb/thumbnail.png)
+**Thumbnail text:** STILL MISSING (file: thumb/thumbnail.png)
 
 **Description**
 ```

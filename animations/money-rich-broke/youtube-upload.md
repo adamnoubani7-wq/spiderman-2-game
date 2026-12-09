@@ -1,7 +1,7 @@
-# Upload sheet: Rich vs Broke: Where the Money Goes
+# Upload sheet: Rich vs Broke
 
 ## Title
-Rich vs Broke: Where the Money Goes
+Two Friends, One Salary: $52K vs $0 in 10 Years
 
 ## Thumbnail
 thumb/thumbnail.png  ("SAME $1,000")

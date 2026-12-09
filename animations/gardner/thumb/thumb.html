@@ -10,11 +10,19 @@ const D = (ctx, o, x, y, s, extra = {}) => drawStick(ctx, C(o, { x, y, s, ...ext
 function draw() { const ctx = document.getElementById('c').getContext('2d');
   galleryRoom(ctx, { x: 960, y: 540, z: 1 });
   ctx.setTransform(1,0,0,1,0,0);
-  painting(ctx, 560, 560, 620, 720, { kind: 'storm', empty: 1 });
-  const g = ctx.createRadialGradient(560, 560, 40, 560, 560, 600); g.addColorStop(0, 'rgba(255,220,150,.35)'); g.addColorStop(1, 'rgba(255,220,150,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080);
-  vignetteDark(ctx, .6);
-  D(ctx, THIEF1, 1500, 2500, 2400, { shadow: false, face: { eyes: 'squint', mouth: 'teeth', look: [-1, .1] } });
-  ctx.save(); ctx.translate(560, 120); ctx.rotate(-.03); rrect(ctx, -500, -85, 1000, 170, 26); fillStroke(ctx, '#d8312b', 12); text(ctx, 'NEVER FOUND', 0, 8, 120, '#fff', INK, 0); ctx.restore();
+  painting(ctx, 640, 520, 640, 500, { kind: 'storm', cut: .72 });
+  // peeled corner flap (canvas back) at the cut
+  ctx.save(); ctx.translate(640, 520); path(ctx, [[-310, 240], [-310, 70], [-150, 240]]); fillStroke(ctx, '#e9dfc4', 5); ctx.restore();
+  knife(ctx, 360, 610, 1, -1.1);
+  // darkness with a flashlight cone on the painting
+  ctx.save(); ctx.beginPath(); ctx.rect(0, 0, 1920, 1080);
+  ctx.moveTo(1190, 845); ctx.lineTo(240, 170); ctx.lineTo(240, 900); ctx.closePath();
+  ctx.fillStyle = 'rgba(5,7,13,.8)'; ctx.fill('evenodd'); ctx.restore();
+  const g = ctx.createRadialGradient(640, 560, 40, 640, 560, 600); g.addColorStop(0, 'rgba(255,230,160,.28)'); g.addColorStop(1, 'rgba(255,230,160,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080);
+  D(ctx, THIEF2, 1700, 2350, 2000, { shadow: false, face: { eyes: 'wide', mouth: 'teeth', look: [-1, .2] } });
+  ctx.save(); ctx.translate(1300, 880); ctx.rotate(.35); rrect(ctx, -110, -45, 220, 90, 18); fillStroke(ctx, '#2a2f3a', 8); circle(ctx, -110, 0, 40); ctx.fillStyle = '#ffe9a8'; ctx.fill(); ctx.restore();
+  ctx.save(); ctx.translate(660, 110); ctx.rotate(-.03); rrect(ctx, -560, -85, 1120, 170, 26); fillStroke(ctx, '#d8312b', 12); text(ctx, 'STILL MISSING', 0, 8, 120, '#fff', INK, 0); ctx.restore();
+  
   document.title = 'ready'; }
 document.fonts.load('700 100px Poppins').then(() => document.fonts.load('700 100px Lora')).then(draw);
 </script></body></html>
