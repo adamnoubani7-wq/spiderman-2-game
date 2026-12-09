@@ -18,15 +18,16 @@ function draw() {
   ctx.save(); ctx.lineJoin = 'round'; ctx.beginPath(); pts.forEach((p, i) => i ? ctx.lineTo(...p) : ctx.moveTo(...p)); ctx.lineWidth = 26; ctx.strokeStyle = '#1b1b1f'; ctx.stroke(); ctx.lineWidth = 14; ctx.strokeStyle = '#5be08f'; ctx.stroke(); ctx.restore();
   // side scenes (visible on desktop/TV, outside the phone-safe middle)
   floorLine(ctx, 930);
-  for (const [x, n] of [[110, 8], [210, 12], [2240, 16], [2345, 22], [2450, 28]]) coinStack(ctx, x, 925, n, 80);
-  for (const [x, y, r] of [[300, 690, -.25]]) bill(ctx, x, y, 150, r);
-  drawStick(ctx, C2(SAM, { x: 430, y: 930, s: 340, shadow: false, arms: { L: [2.6, .2], R: [2.6, .2] }, face: { eyes: 'happy', mouth: 'grin' } }));
-  drawStick(ctx, C2(ALEX, { x: 2120, y: 930, s: 340, shadow: false, arms: { L: [2.6, .2], R: [2.6, .2] }, face: { eyes: 'happy', mouth: 'grin', look: [-1, 0] } }));
+  for (const [x, n] of [[80, 8], [180, 12], [2310, 16], [2410, 22], [2500, 28]]) coinStack(ctx, x, 925, n, 80);
+  for (const [x, y, r] of [[240, 690, -.25]]) bill(ctx, x, y, 150, r);
+  drawStick(ctx, C2(SAM, { x: 360, y: 930, s: 340, shadow: false, arms: { L: [2.6, .2], R: [2.6, .2] }, face: { eyes: 'happy', mouth: 'grin' } }));
+  drawStick(ctx, C2(ALEX, { x: 2200, y: 930, s: 340, shadow: false, arms: { L: [2.6, .2], R: [2.6, .2] }, face: { eyes: 'happy', mouth: 'grin', look: [-1, 0] } }));
   // centre: name + tagline (inside 1546x423 safe area: x 507-2053, y 508-931)
-  ctx.save(); ctx.font = '700 190px Poppins'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
-  ctx.lineWidth = 28; ctx.strokeStyle = '#1b1b1f'; ctx.strokeText('VESTORIQUE', 1280, 660); ctx.fillStyle = '#ffffff'; ctx.fillText('VESTORIQUE', 1280, 660); ctx.restore();
-  ctx.save(); ctx.translate(1280, 800); rrect(ctx, -520, -50, 1040, 100, 50); fillStroke(ctx, '#f4c430', 8); text(ctx, 'Money, explained with stick figures', 0, 4, 52, '#1b1b1f', '#1b1b1f', 0); ctx.restore();
-  text(ctx, 'NEW VIDEO EVERY DAY', 1280, 895, 40, '#ffffff', '#1b1b1f', 8);
+  ctx.save(); ctx.font = '700 150px Poppins'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  ctx.lineWidth = 24; ctx.strokeStyle = '#1b1b1f'; ctx.strokeText('VESTORIQUE', 1280, 650); ctx.fillStyle = '#ffffff'; ctx.fillText('VESTORIQUE', 1280, 650); ctx.restore();
+  ctx.save(); ctx.translate(1280, 768); rrect(ctx, -440, -44, 880, 88, 44); fillStroke(ctx, '#f4c430', 8); text(ctx, 'Money, explained with stick figures', 0, 4, 44, '#1b1b1f', '#1b1b1f', 0); ctx.restore();
+  text(ctx, 'NEW VIDEO EVERY DAY', 1280, 845, 34, '#ffffff', '#1b1b1f', 8);
+  if (location.search.includes('guide')) { ctx.lineWidth = 4; ctx.strokeStyle = 'red'; ctx.strokeRect(507, 508, 1546, 423); ctx.strokeStyle = 'cyan'; ctx.strokeRect(662, 551, 1235, 338); }
   document.title = 'ready'; }
 document.fonts.load('700 100px Poppins').then(draw);
 </script></body></html>
