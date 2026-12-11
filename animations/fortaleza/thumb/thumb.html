@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+@font-face{font-family:Lora;font-weight:400 700;src:url(../web/fonts/Lora-Variable.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script>
+<script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env6.js"></script><script src="../web/env7.js"></script><script src="../web/env8.js"></script><script src="../web/env9.js"></script><script src="../web/env10.js"></script><script src="../web/env11.js"></script><script src="../web/env12.js"></script><script src="../web/env13.js"></script><script src="../web/env14.js"></script>
+<script>
+const D = (ctx, o, x, y, s, extra = {}) => drawStick(ctx, C(o, { x, y, s, ...extra }));
+function draw() { const ctx = document.getElementById('c').getContext('2d');
+  crossSection(ctx, { x: 1000, y: 600, z: 1.12 }, 2, { p: 1, lit: 1, cash: 1, hole: 1, night: 1 });
+  for (let k = 0; k < 9; k++) brick(ctx, XS.hx + 120 + k * 135, XS.ty - 4, .38);
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  D(ctx, DIG2, 1720, 2350, 2000, { shadow: false, face: { eyes: 'wide', mouth: 'grin', look: [-1, -.1] } });
+  ctx.save(); ctx.translate(1150, 150); ctx.rotate(-.03); rrect(ctx, -500, -85, 1000, 170, 26); fillStroke(ctx, GRASSG, 12); text(ctx, 'FAKE GRASS SHOP', 0, 8, 96, '#fff', INK, 0); ctx.restore();
+  arrow(ctx, 760, 240, 470, 300, 22, '#fff');
+  document.title = 'ready'; }
+document.fonts.load('700 100px Poppins').then(() => document.fonts.load('700 100px Lora')).then(draw);
+</script></body></html>
