@@ -1,0 +1,29 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script>
+<script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env5.js"></script>
+<script src="../web/words.js"></script><script src="helpers.js"></script>
+<script>
+const V = new URLSearchParams(location.search).get('v') || 'a';
+function glow(ctx, x, y, r, col) { const g = ctx.createRadialGradient(x, y, 30, x, y, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080); }
+function draw() { const ctx = document.getElementById('c').getContext('2d');
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  if (V === 'a') {
+    ctx.fillStyle = '#16121c'; ctx.fillRect(0, 0, 1920, 1080); glow(ctx, 1450, 520, 700, 'rgba(216,49,43,.5)'); glow(ctx, 480, 420, 620, 'rgba(232,180,60,.35)');
+    ctx.save(); ctx.translate(560, 330); ctx.rotate(-.04);
+    text(ctx, '$400,000,000', 0, -40, 150, GOLD, INK, 18);
+    line(ctx, -540, -30, 540, -30, 26, '#e5484d');
+    text(ctx, 'BROKE', 0, 220, 260, '#e5484d', INK, 26); ctx.restore();
+    for (let k = 0; k < 9; k++) { ctx.save(); ctx.translate(140 + k * 110, 900 + (k % 2) * 60); ctx.rotate(-.4 + k * .1); rrect(ctx, -70, -34, 140, 68, 8); fillStroke(ctx, '#7fc48d', 6); text(ctx, '$', 0, 2, 40, GREEN_D, '#fff', 0); ctx.restore(); }
+    D(ctx, TYB, 1450, 2250, 1900, { shadow: false, arms: guard, face: { eyes: 'wide', mouth: 'o', look: [-1, -.1] } });
+  } else {
+    ctx.fillStyle = '#1a1424'; ctx.fillRect(0, 0, 1920, 1080); glow(ctx, 700, 560, 800, 'rgba(232,180,60,.45)');
+    tiger(ctx, 400, 960, 1.15, 0, 1); goldTub(ctx, 1060, 990, .95);
+    text(ctx, 'HE BOUGHT TIGERS', 760, 190, 130, GOLD, INK, 14);
+    D(ctx, TYS, 1620, 2250, 1900, { shadow: false, face: { eyes: 'wide', mouth: 'o', look: [-1, .1] } });
+  }
+  document.title = 'ready'; }
+document.fonts.load('700 100px Poppins').then(draw);
+</script></body></html>
