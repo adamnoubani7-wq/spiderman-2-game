@@ -3,6 +3,8 @@
 **Title**
 He Won $315 Million and Went Broke #shorts
 
+**Cover image:** thumb/short-cover.png (1080×1920)
+
 **Description**
 ```
 He won $315 million. 5 years later, he said it was all gone. Here's the simple math most lottery winners never learn.

@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../../money-lottery/web/lib.js"></script><script src="../../money-lottery/web/chars.js"></script><script src="../../money-lottery/web/env.js"></script>
+<script src="../../money-lottery/web/env2.js"></script><script src="../../money-lottery/web/env3.js"></script><script src="../../money-lottery/web/env5.js"></script>
+<script>
+const C2 = (b, e) => Object.assign({}, b, e);
+const longHair = col => (c, hx, hy, hr) => { c.save(); c.beginPath(); c.rect(hx - hr * 1.5, hy - hr * 1.5, hr * 3, hr * .8); c.clip(); circle(c, hx, hy, hr * 1.08); fillStroke(c, col, .012); c.restore(); for (const k of [-1, 1]) { rrect(c, hx + k * hr * 1.0 - .03, hy - .07, .06, .28, .03); fillStroke(c, col, .01); } };
+const cowboy = (c, hx, hy, hr) => { ellipse(c, hx, hy - hr * .6, hr * 1.6, hr * .3); fillStroke(c, '#2a2320', hr * .09); path(c, [[hx - hr * .78, hy - hr * .66], [hx - hr * .66, hy - hr * 1.45], [hx, hy - hr * 1.22], [hx + hr * .66, hy - hr * 1.45], [hx + hr * .78, hy - hr * .66]]); fillStroke(c, '#2a2320', hr * .09); line(c, hx - hr * .76, hy - hr * .8, hx + hr * .76, hy - hr * .8, hr * .12, '#b8862f'); };
+const JACK = { cols: ['#3b4a6b', '#3b4a6b'], hat: 'none', belt: false, over: cowboy };
+const V = new URLSearchParams(location.search).get('v') || 'a';
+function glow(ctx, x, y, r, col) { const g = ctx.createRadialGradient(x, y, 30, x, y, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080); }
+function halfTicket(ctx, x, y, s, rot, side) { ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); ctx.beginPath(); if (side < 0) { ctx.moveTo(-200, -110); ctx.lineTo(10, -110); ctx.lineTo(-20, -50); ctx.lineTo(20, 0); ctx.lineTo(-15, 50); ctx.lineTo(15, 110); ctx.lineTo(-200, 110); } else { ctx.moveTo(10, -110); ctx.lineTo(200, -110); ctx.lineTo(200, 110); ctx.lineTo(15, 110); ctx.lineTo(-15, 50); ctx.lineTo(20, 0); ctx.lineTo(-20, -50); } ctx.closePath(); fillStroke(ctx, '#ffd9e8', 7); ctx.save(); ctx.clip(); text(ctx, 'LOTTO', -150, 4, 40, '#d8312b', INK, 0); [7, 12, 23, 41, 50].forEach((n, k) => { circle(ctx, -60 + k * 62, -20, 26); fillStroke(ctx, k === 4 ? '#d8312b' : '#fff', 5); text(ctx, String(n), -60 + k * 62, -18, 24, k === 4 ? '#fff' : INK, INK, 0); }); ctx.restore(); ctx.restore(); }
+function draw() { const ctx = document.getElementById('c').getContext('2d');
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.fillStyle = '#1a1424'; ctx.fillRect(0, 0, 1080, 1920);
+  const g = ctx.createRadialGradient(540, 700, 40, 540, 700, 900); g.addColorStop(0, 'rgba(216,49,43,.5)'); g.addColorStop(1, 'rgba(0,0,0,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1080, 1920);
+  for (let k = 0; k < 10; k++) coin(ctx, 60 + (k * 173) % 960, 580 + ((k * 263) % 420), 40, k);
+  text(ctx, 'HE WON', 540, 220, 130, '#fff', INK, 14);
+  text(ctx, '$315M', 540, 420, 230, GOLD, INK, 22);
+  halfTicket(ctx, 360, 700, 1.2, -.25, -1); halfTicket(ctx, 700, 730, 1.2, .2, 1);
+    drawStick(ctx, C2(JACK, { x: 540, y: 2930, s: 1750, shadow: false, face: { eyes: 'wide', mouth: 'o', look: [0, -.4] } }));
+  ctx.save(); ctx.translate(540, 990); ctx.rotate(-.04); text(ctx, '...THEN $0', 0, 0, 150, '#e5484d', INK, 18); ctx.restore();
+  document.title = 'ready'; }
+document.fonts.load('700 100px Poppins').then(draw);
+</script></body></html>
