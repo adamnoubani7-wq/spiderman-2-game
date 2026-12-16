@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+@font-face{font-family:Lora;font-weight:400 700;src:url(../web/fonts/Lora-Variable.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script><script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env6.js"></script><script src="../web/env7.js"></script><script src="../web/env8.js"></script><script src="../web/env9.js"></script><script src="../web/env10.js"></script><script src="../web/env11.js"></script><script src="../web/env12.js"></script><script src="../web/env13.js"></script><script src="../web/env15.js"></script><script src="../web/words.js"></script><script src="../web/warp.js"></script><script src="../web/shots.js"></script>
+<script>
+function draw() { const ctx = document.getElementById('c').getContext('2d'); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  concreteWall(ctx, { x: 960, y: 540, z: 1 }, 1); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  const g = ctx.createRadialGradient(1380, 560, 50, 1380, 560, 600); g.addColorStop(0, 'rgba(255,214,120,.45)'); g.addColorStop(1, 'rgba(255,214,120,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, 1920, 1080);
+  ctx.save(); ctx.beginPath(); for (let k = 0; k < 3; k++) ctx.arc(1400 + (k - 1) * 150, 520, 172, 0, Math.PI * 2); ctx.clip(); ctx.fillStyle = '#1a1f29'; ctx.fillRect(900, 300, 1000, 500); boxWall(ctx, 930, 300, 13, 7, 80, .45, 3, 0); ctx.restore();
+  ctx.save(); ctx.beginPath(); for (let k = 0; k < 3; k++) { ctx.moveTo(1400 + (k - 1) * 150 + 172, 520); ctx.arc(1400 + (k - 1) * 150, 520, 172, 0, Math.PI * 2); } ctx.lineWidth = 14; ctx.strokeStyle = INK; ctx.stroke(); ctx.restore();
+  gemPile(ctx, 1400, 930, 620, 40, 2, 0); goldBar(ctx, 1180, 900, 1.6); goldBar(ctx, 1620, 905, 1.6); cashStack(ctx, 1400, 930, 5, 220);
+  drawStick(ctx, C(builder(READER), { x: 470, y: 1640, s: 1300, shadow: false, face: { eyes: 'wide', mouth: 'smile', look: [1, -.1] } }));
+  tag(ctx, 1400, 150, 'AGE 76', '#d8312b', '#fff', 120);
+  document.title = 'ready'; }
+document.fonts.load('700 100px Poppins').then(draw);
+</script></body></html>
