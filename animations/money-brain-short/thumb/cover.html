@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script>
+<script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env5.js"></script>
+<script src="../web/words.js"></script><script src="../web/shots.js"></script>
+<script>
+function glow(ctx, x, y, r, col) { const g = ctx.createRadialGradient(x, y, 30, x, y, r); g.addColorStop(0, col); g.addColorStop(1, "rgba(0,0,0,0)"); ctx.fillStyle = g; ctx.fillRect(0, 0, 1080, 1920); }
+function draw() { const ctx = document.getElementById("c").getContext("2d"); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.fillStyle = '#18141f'; ctx.fillRect(0, 0, 1080, 1920); glow(ctx, 540, 700, 700, 'rgba(244,166,184,.4)');
+  text(ctx, 'YOUR BRAIN', 540, 260, 130, '#fff', INK, 14); text(ctx, 'IS THE PROBLEM', 540, 400, 100, '#ff5c5c', INK, 12);
+  brainHead(ctx, 540, 720, 210, 'FUTURE YOU = STRANGER', INK, 1);
+  D(ctx, NOW, 260, 1680, 520, { face: happy, arms: cheer, shadow: false }); bill(ctx, 260, 1130, 200, -.1);
+  D(ctx, FUT, 820, 1680, 500, { face: sad, arms: caneArm, shadow: false }); text(ctx, '$0', 820, 1120, 150, '#ff5c5c', INK, 14);
+  document.title = "ready"; }
+document.fonts.load("700 100px Poppins").then(draw);
+</script></body></html>
