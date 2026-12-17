@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script>
+<script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env5.js"></script>
+<script src="../web/words.js"></script><script src="../web/shots.js"></script>
+<script>
+function glow(ctx, x, y, r, col) { const g = ctx.createRadialGradient(x, y, 30, x, y, r); g.addColorStop(0, col); g.addColorStop(1, "rgba(0,0,0,0)"); ctx.fillStyle = g; ctx.fillRect(0, 0, 1080, 1920); }
+function draw() { const ctx = document.getElementById("c").getContext("2d"); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.fillStyle = '#18141f'; ctx.fillRect(0, 0, 1080, 1920); glow(ctx, 540, 760, 700, 'rgba(47,99,201,.45)');
+  text(ctx, 'THIS SALE', 540, 250, 140, '#fff', INK, 14); text(ctx, 'IS A TRAP', 540, 400, 130, '#ff5c5c', INK, 14);
+  jacket(ctx, 470, 900, 1.15, '#2f63c9'); priceTag(ctx, 760, 700, 1.05, 1, 1, .12);
+  D(ctx, MIA, 280, 1680, 480, { face: happy, arms: bagArm, prop: holdBag, shadow: false });
+  ctx.save(); ctx.translate(760, 1350); ctx.rotate(-.06); rrect(ctx, -250, -80, 500, 160, 20); fillStroke(ctx, '#ff5c5c', 10); text(ctx, 'SAVED $40?', 0, 14, 76, '#fff', INK, 0); ctx.restore();
+  document.title = "ready"; }
+document.fonts.load("700 100px Poppins").then(draw);
+</script></body></html>
