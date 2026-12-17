@@ -1,0 +1,16 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script>
+<script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env5.js"></script>
+<script src="../web/words.js"></script><script src="../web/shots.js"></script>
+<script>
+function draw() { const ctx = document.getElementById("c").getContext("2d"); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.fillStyle = '#18141f'; ctx.fillRect(0, 0, 1080, 1920);
+  text(ctx, 'RULE OF 72', 540, 250, 150, GOLD, INK, 14); text(ctx, 'SAME $500 A MONTH', 540, 390, 72, '#fff', INK, 10);
+  F3.forEach(([ch, nm, col, r, v], k) => { const h = 760 * v / 1130000; rrect(ctx, X3[k] - 130, 1380 - h, 260, h, 20); fillStroke(ctx, col, 10); text(ctx, r + '%', X3[k], 1380 - 60, 70, '#fff', INK, 8); text(ctx, kfmt(v), X3[k], 1380 - h - 60, k === 2 ? 90 : 76, k === 2 ? '#6fe39a' : '#fff', INK, 10);
+    D(ctx, ch, X3[k], 1700, 260, { face: k === 2 ? wow : happy, shadow: false }); });
+  document.title = "ready"; }
+document.fonts.load("700 100px Poppins").then(draw);
+</script></body></html>
