@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+@font-face{font-family:Lora;font-weight:400 700;src:url(../web/fonts/Lora-Variable.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script><script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env6.js"></script><script src="../web/env7.js"></script><script src="../web/env8.js"></script><script src="../web/env9.js"></script><script src="../web/env10.js"></script><script src="../web/env11.js"></script><script src="../web/env12.js"></script><script src="../web/env13.js"></script><script src="../web/env15.js"></script><script src="../web/words.js"></script><script src="../web/warp.js"></script><script src="../web/shots.js"></script>
+<script>
+function draw() { const ctx = document.getElementById('c').getContext('2d'); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  bay(ctx, { x: 960, y: 540, z: 1 }, 2, 'night'); stars(ctx, 60, 3, .7); moon(ctx, 230, 150, 60); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  alcatraz(ctx, 560, 900, .85); searchlight(ctx, 830, 390, 2.5, 1100, .22);
+  raft(ctx, 420, 990, .42, 1); ESC.forEach((ch, k) => D(ctx, ch, 350 + k * 70, 975, 120, { shadow: false, face: grim }));
+  ctx.save(); ctx.translate(1390, 640); rrect(ctx, -470, 60, 940, 120, 20); fillStroke(ctx, '#e8e4da', 8); rrect(ctx, -440, -10, 300, 90, 40); fillStroke(ctx, '#fff', 7);
+  ctx.beginPath(); ctx.moveTo(-170, 70); ctx.quadraticCurveTo(-120, -80, 80, -60); ctx.quadraticCurveTo(320, -50, 470, 60); ctx.closePath(); fillStroke(ctx, '#5a6b8a', 8); ctx.restore();
+  dummyHead(ctx, 1110, 560, 2.6, -.15);
+  arrow(ctx, 1560, 330, 1330, 470, 26, REDC);
+  bigText(ctx, 'MADE OF SOAP', 1270, 160, 135, AMBER, 1);
+  tag(ctx, 1640, 330, 'FAKE HEAD', REDC, '#fff', 60);
+  document.title = 'ready'; }
+document.fonts.load('700 100px Poppins').then(draw);
+</script></body></html>
