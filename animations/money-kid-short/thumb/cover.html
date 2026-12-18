@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script>
+<script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env5.js"></script>
+<script src="../web/words.js"></script><script src="../web/shots.js"></script>
+<script>
+function draw() { const ctx = document.getElementById("c").getContext("2d"); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.fillStyle = '#18141f'; ctx.fillRect(0, 0, 1080, 1920);
+  text(ctx, 'SAME $100', 540, 250, 150, GOLD, INK, 14); text(ctx, 'A MONTH FOR YOUR KID', 540, 380, 66, '#fff', INK, 10);
+  const B = [[290, MIAC, 48009, '$48K', 'FROM BIRTH'], [790, GREEN_D, 13387, '$13K', 'FROM AGE 10']];
+  B.forEach(([x, col, v, lab, st]) => { const h = 600 * v / 48009; rrect(ctx, x - 150, 1400 - h, 300, h, 22); fillStroke(ctx, col, 10); text(ctx, lab, x, 1400 - h - 70, 120, col, '#fff', 12); tag(ctx, x, 1470, st, col, '#fff', 54); });
+  stamp(ctx, 540, 545, 'WAIT 10 YEARS = -$35K', REDC, -.06, 1, 68);
+  D(ctx, MIA, 230, 1800, 290, { face: happy, arms: cheer, shadow: false }); baby(ctx, 420, 1770, .7, 0);
+  D(ctx, LEO, 740, 1800, 290, { face: sad, shadow: false }); D(ctx, KID, 910, 1800, 180, { face: meh2, shadow: false });
+  document.title = "ready"; }
+document.fonts.load("700 100px Poppins").then(draw);
+</script></body></html>
