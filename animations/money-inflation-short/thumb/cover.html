@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script>
+<script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env5.js"></script>
+<script src="../web/words.js"></script><script src="../web/shots.js"></script>
+<script>
+function draw() { const ctx = document.getElementById("c").getContext("2d"); ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.fillStyle = '#18141f'; ctx.fillRect(0, 0, 1080, 1920);
+  text(ctx, 'YOUR CASH IS', 540, 300, 110, '#fff', INK, 10); text(ctx, 'SHRINKING', 540, 450, 150, REDC, INK, 14);
+  bigBill(ctx, 540, 820, 900, -.06); ctx.save(); ctx.globalAlpha = .55; bigBill(ctx, 560, 1180, 650, .05, .5); ctx.restore(); ctx.save(); ctx.globalAlpha = .35; bigBill(ctx, 580, 1460, 420, -.04, .8); ctx.restore();
+  arrow(ctx, 960, 760, 960, 1500, 34, REDC);
+  D(ctx, SAM, 170, 1800, 320, { face: wow, shadow: false, arms: { L: [2.6, .2], R: [2.6, .2] } });
+  document.title = "ready"; }
+document.fonts.load("700 100px Poppins").then(draw);
+</script></body></html>
