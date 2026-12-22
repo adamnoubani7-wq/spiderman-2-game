@@ -1,0 +1,14 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:700;src:url(../web/fonts/Poppins-Bold.ttf)}
+body{margin:0;background:#000}</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script src="../web/lib.js"></script><script src="../web/chars.js"></script><script src="../web/env.js"></script><script src="../web/env2.js"></script><script src="../web/env3.js"></script><script src="../web/env6.js"></script><script src="../web/env7.js"></script><script src="../web/env8.js"></script><script src="../web/env9.js"></script><script src="../web/env10.js"></script><script src="../web/env11.js"></script><script src="../web/env12.js"></script><script src="../web/env13.js"></script><script src="../web/env15.js"></script><script src="../web/words.js"></script><script src="../web/shots.js"></script>
+<script>
+function draw() { const ctx = document.getElementById("c").getContext("2d");
+  vaultRoom(ctx, { x: 960, y: 540, z: 1, cy: 900, sc: 1.6 }, 0, { opened: .8, dark: .5, mess: 1 });
+  ctx.setTransform(1, 0, 0, 1, 0, 0); for (let k = 0; k < 16; k++) diamond(ctx, 80 + (k * 151) % 940, 120 + (k * 263) % 1500, 24 + (k % 3) * 9, k % 5 ? GEM : '#ffe6a8', .9, k);
+  bigText(ctx, '10 LAYERS', 540, 250, 150, AMBER); bigText(ctx, 'OF SECURITY', 540, 410, 110, '#f4f1e8');
+  sandwich(ctx, 540, 820, 2.4, 1, -.08); stamp(ctx, 540, 1110, 'CAUGHT', REDC, -.08, 1, 120);
+  document.title = "ready"; }
+document.fonts.load("700 100px Poppins").then(draw);
+</script></body></html>
